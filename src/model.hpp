@@ -56,6 +56,8 @@ public:
 		for (float s : audio) sum += s * s;
 		float rms = std::sqrt(sum / audio.size());
 
+		//// beam search
+		//whisper_full_params beam_params = whisper_full_default_params(WHISPER_SAMPLING_BEAM_SEARCH);
 		whisper_full_params Parameters = whisper_full_default_params(WHISPER_SAMPLING_GREEDY);
 		Parameters.language = config->Language.c_str();
 		Parameters.n_threads = config->Threads;
@@ -67,16 +69,6 @@ public:
 		Parameters.no_context = true;
 
 		//// beam search
-		//whisper_full_params beam_params = whisper_full_default_params(WHISPER_SAMPLING_BEAM_SEARCH);
-		//Parameters.language = config->Language.c_str();
-		//Parameters.n_threads = config->Threads;
-		//Parameters.translate = config->Translate;
-		//Parameters.print_special = false;
-		//Parameters.print_progress = false;
-		//Parameters.print_realtime = false;
-		//Parameters.print_timestamps = false;
-		//Parameters.no_context = true;
-
 		//int ret = whisper_full(
 		//	context.get(),
 		//	beam_params,    // use beam search
