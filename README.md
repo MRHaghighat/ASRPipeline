@@ -1,4 +1,5 @@
-# ASR Pipeline — Real-Time Speech Recognition in Modern C++20
+# ASR Pipeline
+# A Real-Time Speech Recognition in Modern C++20
 
 An Automatic Speech Recognition pipeline built from scratch in C++20, wrapping [Whisper.cpp](https://github.com/ggerganov/whisper.cpp). Supports real-time microphone input transcription on Windows.
 
