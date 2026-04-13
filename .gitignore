@@ -1,0 +1,41 @@
+# Ignore build directories
+build/
+cmake-build-*/
+
+# Ignore temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+
+# Ignore IDE-specific files
+*.sln
+*.vcxproj*
+*.user
+.idea/
+.vscode/
+.vs/
+
+# Ignore compiled object files and binaries
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+
+# Ignore Whisper model files (if too large for Git)
+models/*.bin
+
+# Ignore PortAudio build artifacts (if applicable)
+portaudio/
+
+# Ignore Whisper.cpp build artifacts
+model/whisper.cpp/build/
+model/whisper.cpp/cmake-build-*/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
